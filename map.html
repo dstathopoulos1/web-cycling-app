@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Map</title>
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="add-ride.html">Add Ride</a>
+            <a href="history.html">History</a>
+            <a href="map.html">Map</a>
+            <a href="#" id="logoutLink">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Route Map</h2>
+            <p class="small">
+                This map shows a basic visualisation of the selected route.
+                (GPS tracking is planned as future improvement.)
+            </p>
+
+            <label>Select a route</label>
+            <select id="routeSelect"></select>
+
+            <div style="margin-top:20px;">
+                <iframe id="mapFrame"
+                        width="100%"
+                        height="400"
+                        style="border:0;"
+                        loading="lazy"
+                        allowfullscreen></iframe>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/map.js"></script>
+</body>
+</html>

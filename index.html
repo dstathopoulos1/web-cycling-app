@@ -1,0 +1,36 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Web Cycling App – Login</title>
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+    <header>
+        <strong>Web Cycling App</strong>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Login</h2>
+            <p class="small">A simple login for the project (LocalStorage-based, not real authentication).</p>
+
+            <label>Username</label>
+            <input id="username" placeholder="e.g. Dimitris" />
+
+            <button class="btn" id="loginBtn">Enter</button>
+        </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script>
+    document.getElementById("loginBtn").addEventListener("click", () => {
+      const u = document.getElementById("username").value.trim();
+      if (!u) { alert("Please enter a username."); return; }
+      setCurrentUser(u);
+      window.location.href = "dashboard.html";
+    });
+    </script>
+</body>
+</html>

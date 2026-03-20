@@ -1,0 +1,33 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>History</title>
+    <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="add-ride.html">Add Ride</a>
+            <a href="history.html">History</a>
+            <a href="map.html">Map</a>
+            <a href="#" id="logoutLink">Logout</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            <h2>Ride History</h2>
+            <p class="small">Showing rides for user: <strong id="user"></strong></p>
+            <div id="list"></div>
+            <p class="small" id="empty"></p>
+        </div>
+    </main>
+
+    <script src="js/auth.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/history.js"></script>
+</body>
+</html>

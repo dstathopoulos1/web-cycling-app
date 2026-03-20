@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f6f7fb;
+}
+
+header {
+    background: #111;
+    color: #fff;
+    padding: 14px 18px;
+}
+
+main {
+    max-width: 900px;
+    margin: 18px auto;
+    padding: 0 14px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 12px 0;
+}
+
+nav a {
+    margin-right: 12px;
+    color: #fff;
+    text-decoration: none;
+}
+
+label {
+    display: block;
+    margin: 10px 0 6px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn {
+    background: #111;
+    color: #fff;
+}
+
+.small {
+    color: #555;
+    font-size: 14px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.col {
+    flex: 1;
+}
